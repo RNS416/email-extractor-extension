@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Email Extractor",
+  "version": "1.0",
+  "description": "Extracts email addresses from the current page.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png"
+    }
+  }
+}
